@@ -1,9 +1,9 @@
 class Csub < Formula
   desc "Use Codex subscription models through a local OpenAI-compatible API"
   homepage "https://github.com/gitliu-my/codex_subscription_client"
-  url "https://github.com/gitliu-my/codex_subscription_client/releases/download/v0.13.0/csub-macos-arm64.tar.gz"
-  version "0.13.0"
-  sha256 "71cf8a6017a04c726a482693f41b081e87658b5f4548d48e8b3925740bab227d"
+  url "https://github.com/gitliu-my/codex_subscription_client/releases/download/v0.13.1/csub-macos-arm64.tar.gz"
+  version "0.13.1"
+  sha256 "a24adf82b356fe7fc7af68b7e42001d328ae3ddc7ba830792cbc10fc30c70215"
 
   depends_on arch: :arm64
 
